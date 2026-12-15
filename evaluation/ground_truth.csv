@@ -1,0 +1,21 @@
+
+source_file,document_type,field_name,original_value,standardized_value
+sample_01..jpeg,water_service_record,record_id,001,001
+sample_01..jpeg,water_service_record,address,25 Main Street,25 Main Street
+sample_01..jpeg,water_service_record,date,"Jan 28, 1971",1971-01-28
+sample_01..jpeg,water_service_record,pipe_material,Copper,Copper
+sample_01..jpeg,water_service_record,pipe_diameter,2 inches,50.8 mm
+sample_01..jpeg,water_service_record,pipe_length,14 ft,4.27 m
+sample_01..jpeg,water_service_record,depth,5 ft,1.52 m
+sample_01..jpeg,water_service_record,remarks,Good condition,Good condition
+sample_02.png,ac_electrical_service_card,work_order_number,48251,48251
+sample_02.png,ac_electrical_service_card,record_id,003,003
+sample_02.png,ac_electrical_service_card,address,18 Maple Road,18 Maple Road
+sample_02.png,ac_electrical_service_card,premises_type,Residential,Residential
+sample_02.png,ac_electrical_service_card,cable_type,SWA,SWA
+sample_02.png,ac_electrical_service_card,cable_length,35 ft,10.67 m
+sample_02.png,ac_electrical_service_card,voltage,240 V,240 V
+sample_02.png,ac_electrical_service_card,phase,Single phase,Single phase
+sample_02.png,ac_electrical_service_card,fuse_size,60 A,60 A
+sample_02.png,ac_electrical_service_card,date_completed,"June 12, 1992",1992-06-12
+sample_02.png,ac_electrical_service_card,remarks,New service connection,New service connection

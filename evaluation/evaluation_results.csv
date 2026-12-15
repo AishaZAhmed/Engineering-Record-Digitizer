@@ -1,0 +1,20 @@
+source_file,document_type_expected,field_name,original_value_expected,standardized_value_expected,document_type_actual,original_value_actual,standardized_value_actual,_merge,extraction_correct,standardization_correct
+sample_01..jpeg,water_service_record,record_id,001,001,water_service_record,001,001,both,True,True
+sample_01..jpeg,water_service_record,address,25 Main Street,25 Main Street,water_service_record,25 Main Street,25 Main Street,both,True,True
+sample_01..jpeg,water_service_record,date,"Jan 28, 1971",1971-01-28,water_service_record,"Jan 28, 1971",1971-01-28,both,True,True
+sample_01..jpeg,water_service_record,pipe_material,Copper,Copper,water_service_record,Copper,Copper,both,True,True
+sample_01..jpeg,water_service_record,pipe_diameter,2 inches,50.8 mm,water_service_record,2 inches,50.8 mm,both,True,True
+sample_01..jpeg,water_service_record,pipe_length,14 ft,4.27 m,water_service_record,14 ft,4.27 m,both,True,True
+sample_01..jpeg,water_service_record,depth,5 ft,1.52 m,water_service_record,5 ft,1.52 m,both,True,True
+sample_01..jpeg,water_service_record,remarks,Good condition,Good condition,water_service_record,Good condition,Good condition,both,True,True
+sample_02.png,ac_electrical_service_card,work_order_number,48251,48251,ac_electrical_service_card,48251,48251,both,True,True
+sample_02.png,ac_electrical_service_card,record_id,003,003,ac_electrical_service_card,003,003,both,True,True
+sample_02.png,ac_electrical_service_card,address,18 Maple Road,18 Maple Road,ac_electrical_service_card,18 Maple Road,18 Maple Road,both,True,True
+sample_02.png,ac_electrical_service_card,premises_type,Residential,Residential,ac_electrical_service_card,Residential,Residential,both,True,True
+sample_02.png,ac_electrical_service_card,cable_type,SWA,SWA,ac_electrical_service_card,SWA,SWA,both,True,True
+sample_02.png,ac_electrical_service_card,cable_length,35 ft,10.67 m,ac_electrical_service_card,35 ft,10.67 m,both,True,True
+sample_02.png,ac_electrical_service_card,voltage,240 V,240 V,ac_electrical_service_card,240 V,240 V,both,True,True
+sample_02.png,ac_electrical_service_card,phase,Single phase,Single phase,ac_electrical_service_card,Single phase,Single phase,both,True,True
+sample_02.png,ac_electrical_service_card,fuse_size,60 A,60 A,ac_electrical_service_card,60 A,60 A,both,True,True
+sample_02.png,ac_electrical_service_card,date_completed,"June 12, 1992",1992-06-12,ac_electrical_service_card,"June 12, 1992",1992-06-12,both,True,True
+sample_02.png,ac_electrical_service_card,remarks,New service connection,New service connection,ac_electrical_service_card,New service connection,New service connection,both,True,True
